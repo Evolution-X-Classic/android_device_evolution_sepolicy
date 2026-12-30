@@ -1,0 +1,5 @@
+# Custom version
+ro.evolution.version                   u:object_r:custom_version_prop:s0
+ro.evolution.build.version             u:object_r:custom_version_prop:s0
+ro.evolution.build.type                u:object_r:custom_version_prop:s0
+ro.evolution.device                    u:object_r:custom_version_prop:s0
